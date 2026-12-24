@@ -28,6 +28,8 @@ Provides market-wide regime context to interpret portfolio volatility and tail b
 > **Disclaimer:** Historical market series are sourced from FRED for the `1/4/2021`–`12/17/2026` window; sleeve weights and mandate limit configurations are illustrative setup parameters for portfolio risk and governance demonstration purposes.
 
 ## Repository Contents
-* `/` — Power BI report file (`.pbix`)
-* `assets/` — High-resolution dashboard screenshots
+* `Risk_Analytics_Dashboard.pbix` — Power BI report file
+* `Assets/` — High-resolution dashboard screenshots
+* `FRED_Data/` — Source market data series from FRED
 * `README.md` — Project documentation and architecture summary
+
