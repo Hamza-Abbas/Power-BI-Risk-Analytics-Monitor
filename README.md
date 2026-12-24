@@ -18,7 +18,7 @@ Provides market-wide regime context to interpret portfolio volatility and tail b
 * **Market & Rates Series:** Daily CBOE VIX trajectory and US 10Y vs. 2Y Treasury yield dynamics.
 * **Monthly Volatility Seasonality:** Monthly annualized volatility profile highlighting seasonal peaks in spring (`April`, `19.25%`) and late autumn (`November`, `15.80%`) versus calmer summer months (`July`, `9.85%`).
 
-![Macro & Volatility Regime Monitor](Assets/Macro And Regime Monitor.png)
+![Macro & Volatility Regime Monitor](Assets/Macro-And-Regime-Monitor.png)
 
 ## Architecture & Modeling Highlights
 * **Data & Modeling:** Star-schema structure separating market/macro time series and sleeve/mandate attributes, with interactive **Fund Sleeve** and **Analysis Window** filtering.
