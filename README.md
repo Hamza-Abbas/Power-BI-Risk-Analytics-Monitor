@@ -10,7 +10,7 @@ Tracks portfolio- and sleeve-level risk metrics alongside mandate threshold comp
 * **Drawdown & Allocation Context:** Underwater drawdown curve over the selected window paired with a Portfolio vs. Benchmark weight comparison across fund sleeves (*Core Equity Sleeve*, *Tactical Growth Sleeve*, *Defensive Multi-Asset*).
 * **Mandate Compliance Table:** Sleeve-by-sleeve breakdown of weights, volatility and drawdown limits, status flags (`Within Limit` / `Breach`), tracking error, Historical VaR (`95%`), and CVaR (`95%`).
 
-![Risk & Mandate Overview](Assets/Risk-And-Mandate-Overview.png)
+![Risk & Mandate Overview](Assets/Risk%20And%20Mandate%20Overview.png)
 
 ### 2. Macro & Volatility Regime Monitor
 Provides market-wide regime context to interpret portfolio volatility and tail behavior:
@@ -18,7 +18,7 @@ Provides market-wide regime context to interpret portfolio volatility and tail b
 * **Market & Rates Series:** Daily CBOE VIX trajectory and US 10Y vs. 2Y Treasury yield dynamics.
 * **Monthly Volatility Seasonality:** Monthly annualized volatility profile highlighting seasonal peaks in spring (`April`, `19.25%`) and late autumn (`November`, `15.80%`) versus calmer summer months (`July`, `9.85%`).
 
-![Macro & Volatility Regime Monitor](Assets/Macro-And-Regime-Monitor.png)
+![Macro & Volatility Regime Monitor](Assets/Macro%20And%20Regime%20Monitor.png)
 
 ## Architecture & Modeling Highlights
 * **Data & Modeling:** Star-schema structure separating market/macro time series and sleeve/mandate attributes, with interactive **Fund Sleeve** and **Analysis Window** filtering.
